@@ -49,7 +49,13 @@ Acesse o IP através do navegador e você verá uma tela a tela que viu quando e
 
 ![WIFI Setup](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/wifi_setup.jpeg)
 
-Coloque um nome que você identifique o dispositivo, o servidor do seu ThingsBoard e o token registrado no ThingsBoard. Então, clique em "Save" e tudo pronto!
+Coloque um nome que você identifique o dispositivo, o servidor do seu ThingsBoard e o token registrado no ThingsBoard.
+
+Trigger: Porcentagem que o umidificador deve começar a trabalhar ao ser atingida.
+Working Time: Tempo em segundos que o umidificador deve trabalhar constantemente.
+Delay Time: Tempo em segundos que o umidificador deve esperar até uma nova verificação e trabalhar novamente.
+
+Então, clique em "Save" e tudo pronto!
 
 OBS: Aguarde alguns segundos até que "OFF" desapareça e apareça "ON", se não acontecer, você provavelmente entrou com o servidor ou token errado e o dispositivo não está conseguindo se conectar ao ThingsBoard.
 
