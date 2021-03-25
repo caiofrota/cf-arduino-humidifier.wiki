@@ -51,9 +51,9 @@ Acesse o IP através do navegador e você verá uma tela a tela que viu quando e
 
 Coloque um nome que você identifique o dispositivo, o servidor do seu ThingsBoard e o token registrado no ThingsBoard.
 
-Trigger: Porcentagem que o umidificador deve começar a trabalhar ao ser atingida.
-Working Time: Tempo em segundos que o umidificador deve trabalhar constantemente.
-Delay Time: Tempo em segundos que o umidificador deve esperar até uma nova verificação e trabalhar novamente.
+- Trigger: Porcentagem que o umidificador deve começar a trabalhar ao ser atingida.
+- Working Time: Tempo em segundos que o umidificador deve trabalhar constantemente.
+- Delay Time: Tempo em segundos que o umidificador deve esperar até uma nova verificação e trabalhar novamente.
 
 Então, clique em "Save" e tudo pronto!
 
