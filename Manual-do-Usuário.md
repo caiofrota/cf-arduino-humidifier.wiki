@@ -93,6 +93,16 @@ Você poderá alterar esses valores rotacionando o botão pra esquerda ou pra di
 
 ![Delay Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_delay_time.jpeg)
 
+### Iniciando (AP) Ponto de Acesso
+
+Para iniciar o AP (Ponto de Acesso) você deve pressionar e segurar o botão por pelo menos 3 segundos ou até ver AP no canto inferior direito do visor.
+
+### Redefinindo Dispositivo para as Configuções Iniciais
+
+Para redefinir o dispositivo para as configurações iniciais você deverá pressionar e segurar o botão por pelo menos 10 segundos ou até o visor desligar.
+
+OBS: Após isso, você deverá reconfigurá-lo conforme descrito no início deste manual.
+
 ### Painel ThingsBoard
 
 ![ThingsBoard](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/thingsboard.jpeg)
