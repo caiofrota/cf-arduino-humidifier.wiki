@@ -93,6 +93,14 @@ You can change those values rotating the knob either to right or to left once yo
 
 ![Delay Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_delay_time.jpeg)
 
+### Start AP Mode
+
+To start the AP mode you should press and hold the button for at least 3 seconds or when you can see "AP" on bottom right corner of the display.
+
+### Reseting device
+
+To reset the device you should press and hold the button for at least 10 seconds or when the display turn off.
+
 ### ThingsBoard panel
 
 ![ThingsBoard](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/thingsboard.jpeg)
