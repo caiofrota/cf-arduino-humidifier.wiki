@@ -40,7 +40,7 @@ Contact us at caiofrota@gmail.com for questions and we'll help you sort it out.
 
 ## Issues
 
-Find a bug or want to request a new feature? Please let us know by [submitting an issue](https://github.com/caiofrota/cf-arduino-thermostat/issues).
+Find a bug or want to request a new feature? Please let us know by [submitting an issue](https://github.com/caiofrota/cf-arduino-humidifier/issues).
 
 ## Contributing
 
