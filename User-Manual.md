@@ -97,9 +97,11 @@ You can change those values rotating the knob either to right or to left once yo
 
 To start the AP mode you should press and hold the button for at least 3 seconds or when you can see "AP" on bottom right corner of the display.
 
-### Reseting device
+### Hard Reseting device
 
-To reset the device you should press and hold the button for at least 10 seconds or when the display turn off.
+To hard reset the device you should press and hold the button for at least 10 seconds or when the display turns off.
+
+Note: After that, you should reconfigure the device as described in this manual.
 
 ### ThingsBoard panel
 
