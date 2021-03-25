@@ -19,7 +19,7 @@
 * Transistor BC337-25
 * Resistor 1K
 * Enclosure Box
-* Food Stogare COntainer
+* Food Stogare Container
 * Jump Wires
   * 12 Female to Female
   * 6 Y 1-Female to 2-Female
