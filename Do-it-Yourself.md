@@ -36,3 +36,4 @@
 ![In the Box Open](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/final_open.jpeg)
 ![In the Box 01](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/final01.jpeg)
 ![In the Box 02](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/final02.jpeg)
+![CF Humidifier](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/final.gif)
