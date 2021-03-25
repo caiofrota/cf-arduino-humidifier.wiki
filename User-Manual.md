@@ -51,9 +51,9 @@ Access the device IP on your browser and you will see the screen you have seen w
 
 Enter a name that you can identify the device, the server of your ThingsBoard and the device token registered on ThingsBoard.
 
-Trigger: The percent value that the humidifier should start to make fog.
-Working Time: Time in Seconds that the humidifier should work constantly.
-Delay Time: Time in Seconds that the humidifier should wait before turn fog maker on again.
+- Trigger: The percent value that the humidifier should start to make fog.
+- Working Time: Time in Seconds that the humidifier should work constantly.
+- Delay Time: Time in Seconds that the humidifier should wait before turn fog maker on again.
 
 Then, tap on "Save" and it's all set!
 
