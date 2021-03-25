@@ -29,7 +29,7 @@
 
 ## Scheme
 
-![Circuit NodeMCU](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/scheme.jpeg)
+![Circuit NodeMCU](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/scheme.jpg)
 
 ## Project in the box
 
