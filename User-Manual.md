@@ -69,6 +69,30 @@ Download the file corresponding to your device and access the device IP on your 
 
 Select the bin file and click on a red "Update" that will appear after you have selected the BIN file.
 
+### Display and Knob Button
+
+There's a knob and button that will able you to config the humidifier!
+
+When you click the button you can notice a little change in the bottom right value and you can see 3 values followed by % (Percent Sign), WT and DT.
+
+- % (Percent Sign): Humidity Trigger, the percent value that the humidifier should start to make fog.
+- WT: Working Time in Seconds that the humidifier should work constantly.
+- DT: Delay Time in Seconds that the humidifier should wait before turn fog maker on again.
+
+You can change those values rotating the knob either to right or to left once you are seeing the value that you want to change.
+
+#### Humidity Trigger
+
+![Humidity Trigger](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_humidity_trg.jpeg)
+
+#### Working Time
+
+![Working Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_working_time.jpeg)
+
+#### Delay Time
+
+![Delay Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_delay_time.jpeg)
+
 ### ThingsBoard panel
 
 ![ThingsBoard](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/thingsboard.jpeg)
