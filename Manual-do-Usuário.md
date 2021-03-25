@@ -69,6 +69,30 @@ Baixe o arquivo correspondente ao seu dispositivo, acesse o IP através do seu n
 
 Selecione o arquivo e clique no "Update" que aparecerá em vermelho após você selecionar o arquivo.
 
+### Visor e Botão de Controle
+
+Há um botão de controle que possibilita você configurar o umidificador!
+
+Ao clicar no botão, você perceberá uma pequena mudança no valor inferior direito e você verá 3 valores seguidos por % (Porcentagem), WT e DT.
+
+- % (Percent Sign): Gatilho de Umidade, porcentagem que o umidificador deve começar a trabalhar ao ser atingida.
+- WT (Working Time): Tempo em segundos que o umidificador deve trabalhar constantemente.
+- DT (Delay Time): Tempo em segundos que o umidificador deve esperar até uma nova verificação e trabalhar novamente.
+
+Você poderá alterar esses valores rotacionando o botão pra esquerda ou pra direita uma vez que você esteja vendo o valor que deseja alterar.
+
+#### Gatilho de umidade
+
+![Humidity Trigger](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_humidity_trg.jpeg)
+
+#### Tempo de Trabalho
+
+![Working Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_working_time.jpeg)
+
+#### Tempo de Espera
+
+![Delay Time](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/display_delay_time.jpeg)
+
 ### Painel ThingsBoard
 
 ![ThingsBoard](https://github.com/caiofrota/cf-arduino-humidifier/blob/main/img/thingsboard.jpeg)
